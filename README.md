@@ -19,6 +19,7 @@ An experimental website built to be experienced, not simply browsed.
 - [**GitHub — What I build**](https://github.com/Binzvv)
 - [**Pinterest — What shapes my taste**](https://pin.it/6kzeYiOl7)
 - [**X — What I think**](https://x.com/platinumtrsh)
+- [Behance — My brand work](/www.behance.net/binztamang))
 - [**LinkedIn — My professional background**](https://www.linkedin.com/in/binodtamang)
 
 ---
